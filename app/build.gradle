@@ -2,10 +2,10 @@ plugins {
     id 'com.android.application'
 }
 android {
-    namespace 'com.example.app'
+    namespace 'com.yahya.apkstudio'
     compileSdk 34
     defaultConfig {
-        applicationId "com.example.app"
+        applicationId "com.yahya.apkstudio"
         minSdk 21
         targetSdk 34
         versionCode 1
